@@ -37,7 +37,7 @@ solubility_inference_api/
 Clone the repository:
 
 ```bash
-git clone <repository_url>
+git clone git clone https://github.com/Jeshwanth-7/solubility-inference-api.git
 cd solubility_inference_api
 ```
 
