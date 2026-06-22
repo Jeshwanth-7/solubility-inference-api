@@ -1,0 +1,16 @@
+fastapi==0.138.0
+uvicorn==0.46.0
+
+numpy==1.23.5
+pandas
+scikit-learn==1.7.2
+lightgbm==4.6.0
+joblib==1.5.3
+
+rdkit
+mordred==1.2.0
+
+openpyxl==3.1.5
+python-multipart==0.0.28
+
+pydantic
